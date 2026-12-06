@@ -1,6 +1,6 @@
 "use client";
 
-import { Smartphone, Headphones } from "lucide-react";
+import { Smartphone, Headphones, Tablet, Laptop } from "lucide-react";
 import { categories } from "@/data/categories";
 import { products } from "@/data/products";
 import { useShop } from "@/context/ShopContext";
@@ -19,14 +19,15 @@ export function Categories() {
       <div className="flex items-end justify-between gap-4">
         <div>
           <p className="text-xs font-bold uppercase tracking-wider text-accent">Browse</p>
-          <h2 className="mt-2 text-3xl font-extrabold tracking-tight text-ink sm:text-4xl">Shop by brand</h2>
+          <h2 className="mt-2 text-3xl font-extrabold tracking-tight text-ink sm:text-4xl">Shop by category</h2>
         </div>
       </div>
 
-      <ul className="mt-8 grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3 lg:grid-cols-6">
+      <ul className="mt-8 grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-4">
         {categories.map((c) => {
           const count = products.filter((p) => p.category === c.id).length;
-          const Icon = c.id === "accessories" ? Headphones : Smartphone;
+          const Icon =
+            c.id === "accessories" ? Headphones : c.id === "ipad" ? Tablet : c.id === "laptops" ? Laptop : Smartphone;
           return (
             <li key={c.id}>
               <button

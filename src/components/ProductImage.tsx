@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { Cable, Headphones, Plug, BatteryCharging } from "lucide-react";
 import type { Product } from "@/data/types";
 
@@ -63,6 +64,35 @@ function PhoneBack({ color, art }: { color: string; art: Product["art"] }) {
   );
 }
 
+function TabletBack({ color }: { color: string }) {
+  return (
+    <svg viewBox="0 0 300 400" className="h-full w-auto drop-shadow-[0_18px_24px_rgba(0,0,0,0.18)]" role="img" aria-hidden="true">
+      <rect x="14" y="10" width="272" height="380" rx="26" fill={color} />
+      <rect x="14" y="10" width="272" height="380" rx="26" fill="none" stroke="#111" strokeOpacity="0.18" strokeWidth="2" />
+      <rect x="34" y="28" width="46" height="46" rx="12" fill="#111" fillOpacity="0.12" stroke="#111" strokeOpacity="0.2" />
+      <circle cx="49" cy="43" r="8" fill="#111" />
+      <circle cx="66" cy="58" r="3" fill="#111" opacity="0.5" />
+      <rect x="126" y="360" width="48" height="6" rx="3" fill="#111" opacity="0.15" />
+    </svg>
+  );
+}
+
+function LaptopSvg({ color }: { color: string }) {
+  return (
+    <svg viewBox="0 0 440 300" className="h-full w-auto drop-shadow-[0_18px_24px_rgba(0,0,0,0.18)]" role="img" aria-hidden="true">
+      <rect x="62" y="16" width="316" height="204" rx="14" fill={color} />
+      <rect x="62" y="16" width="316" height="204" rx="14" fill="none" stroke="#111" strokeOpacity="0.2" strokeWidth="2" />
+      <rect x="72" y="26" width="296" height="184" rx="8" fill="#111111" />
+      <clipPath id="laptop-screen"><rect x="72" y="26" width="296" height="184" rx="8" /></clipPath>
+      <circle cx="300" cy="190" r="70" fill="#e3182b" opacity="0.9" clipPath="url(#laptop-screen)" />
+      <rect x="180" y="34" width="80" height="6" rx="3" fill="#000" />
+      <path d="M20 224 H420 L404 252 Q402 258 394 258 H46 Q38 258 36 252 Z" fill={color} />
+      <path d="M20 224 H420 L404 252 Q402 258 394 258 H46 Q38 258 36 252 Z" fill="none" stroke="#111" strokeOpacity="0.2" strokeWidth="2" />
+      <rect x="186" y="224" width="68" height="8" rx="4" fill="#111" opacity="0.18" />
+    </svg>
+  );
+}
+
 const accessoryIcons = {
   charger: Plug,
   earbuds: Headphones,
@@ -74,9 +104,22 @@ export function ProductImage({
   product,
   className = "",
 }: {
-  product: Pick<Product, "art" | "color" | "accessoryIcon" | "name">;
+  product: Pick<Product, "art" | "color" | "accessoryIcon" | "name" | "image">;
   className?: string;
 }) {
+  if (product.image) {
+    return (
+      <div className={`relative ${className}`} role="img" aria-label={product.name}>
+        <Image
+          src={product.image}
+          alt={product.name}
+          fill
+          sizes="(min-width: 1024px) 25vw, 50vw"
+          className="object-contain p-4"
+        />
+      </div>
+    );
+  }
   if (product.art === "accessory") {
     const Icon = accessoryIcons[product.accessoryIcon ?? "charger"];
     return (
@@ -98,7 +141,13 @@ export function ProductImage({
       aria-label={product.name}
     >
       <div className="flex h-full items-center justify-center gap-0">
-        <PhoneBack color={product.color} art={product.art} />
+        {product.art === "tablet" ? (
+          <TabletBack color={product.color} />
+        ) : product.art === "laptop" ? (
+          <LaptopSvg color={product.color} />
+        ) : (
+          <PhoneBack color={product.color} art={product.art} />
+        )}
       </div>
     </div>
   );

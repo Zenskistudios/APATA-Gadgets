@@ -14,9 +14,9 @@ const jakarta = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "APATA Gadgets | Smartphones & Accessories",
+  title: "APATA Gadgets | Phones, Tablets, Laptops & Accessories",
   description:
-    "Shop smartphones and accessories from Apple, Samsung, Google Pixel, Tecno and Infinix at APATA Gadgets.",
+    "Shop smartphones, iPads, laptops and accessories from Apple, Samsung, Google Pixel, Tecno, Infinix and more at APATA Gadgets.",
   applicationName: "APATA Gadgets",
 };
 

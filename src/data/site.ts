@@ -4,7 +4,7 @@ import { BadgeCheck, Headset, Truck, CreditCard } from "lucide-react";
 export const siteConfig = {
   name: "APATA Gadgets",
   description:
-    "Smartphones and accessories from leading brands. Browse the range, compare prices and shop with confidence.",
+    "Smartphones, tablets, laptops and accessories from leading brands. Browse the range, compare prices and shop with confidence.",
   contact: {
     phone: "+234 000 000 0000",
     email: "hello@your-domain.com",

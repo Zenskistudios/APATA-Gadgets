@@ -9,14 +9,14 @@ export function Hero() {
         <div className="max-w-xl">
           <p className="inline-flex items-center gap-2 rounded-full bg-canvas px-3 py-1.5 text-xs font-bold uppercase tracking-wider text-ink ring-1 ring-black/5">
             <span className="h-1.5 w-1.5 rounded-full bg-accent" aria-hidden />
-            Smartphones &amp; accessories
+            Phones, tablets &amp; laptops
           </p>
           <h1 className="mt-5 text-[2.5rem] font-extrabold leading-[1.05] tracking-tight text-ink sm:text-6xl">
             Find the phone that <span className="text-accent">fits your life.</span>
           </h1>
           <p className="mt-5 text-base leading-relaxed text-body sm:text-lg">
-            Browse the latest iPhone, Samsung, Google Pixel, Tecno and Infinix
-            smartphones, plus the accessories to go with them, all in one place.
+            Browse iPhone, Samsung, Google Pixel, Tecno and Infinix smartphones,
+            plus iPads, laptops and the accessories to go with them, all in one place.
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <Link
