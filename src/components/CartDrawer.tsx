@@ -62,7 +62,7 @@ export function CartDrawer() {
               {items.map(({ line, product }) => (
                 <li key={product.id} className="flex gap-4 py-4">
                   <div className="h-24 w-20 shrink-0 overflow-hidden rounded-xl bg-canvas">
-                    <ProductImage product={product} className="h-full [&>div]:h-[80%] [&_span]:h-14 [&_span]:w-14 [&_svg.lucide]:h-6 [&_svg.lucide]:w-6" />
+                    <ProductImage product={product} className="h-full" />
                   </div>
                   <div className="flex min-w-0 flex-1 flex-col">
                     <p className="text-xs font-semibold uppercase tracking-wider text-accent">{product.brand}</p>

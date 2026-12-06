@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import { PhoneBack, PhoneSvg } from "./ProductImage";
+import { HeroArt } from "./HeroArt";
 
 export function Hero() {
   return (
@@ -37,14 +37,7 @@ export function Hero() {
         <div className="relative mx-auto flex h-[340px] w-full max-w-[520px] items-center justify-center sm:h-[440px] lg:h-[520px]">
           <div className="absolute inset-x-6 inset-y-6 rounded-[2.5rem] bg-canvas" aria-hidden />
           <div className="absolute bottom-6 right-6 h-40 w-40 rounded-full bg-accent sm:h-56 sm:w-56" aria-hidden />
-          <div className="relative flex h-[88%] items-end gap-3 sm:gap-5" aria-hidden>
-            <div className="h-[86%] -rotate-6 self-end">
-              <PhoneBack color="#cfc9c0" art="iphone" />
-            </div>
-            <div className="h-full rotate-3">
-              <PhoneSvg color="#2b2b2b" />
-            </div>
-          </div>
+          <HeroArt />
         </div>
       </div>
     </section>

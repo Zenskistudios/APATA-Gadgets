@@ -19,7 +19,7 @@ export function ProductCard({ product }: { product: Product }) {
         className="relative block bg-canvas"
         aria-label={`View details for ${product.name}`}
       >
-        <ProductImage product={product} className="aspect-[4/4.2] [&>div]:h-[78%]" />
+        <ProductImage product={product} className="aspect-[4/4.2]" />
         <span className="absolute left-3 top-3 rounded-full bg-white px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-body ring-1 ring-black/5">
           Demo item
         </span>
