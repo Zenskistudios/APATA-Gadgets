@@ -36,7 +36,7 @@ export default async function ProductPage({ params }: PageProps<"/product/[slug]
 
       <div className="mt-6 grid gap-8 lg:grid-cols-2 lg:gap-14">
         <div className="rounded-3xl border border-mist bg-white">
-          <ProductImage product={product} className="aspect-square" />
+          <ProductImage product={product} className="aspect-square [&>div]:h-[80%]" />
         </div>
 
         <div>

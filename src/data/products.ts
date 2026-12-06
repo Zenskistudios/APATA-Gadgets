@@ -15,6 +15,8 @@ export const products: Product[] = [
     price: 1850000,
     previousPrice: 1950000,
     availability: "unconfirmed",
+    color: "#cfc9c0",
+    art: "iphone",
     description:
       "Sample listing for a flagship iPhone. Replace this text with the real product description.",
     specs: [
@@ -31,6 +33,8 @@ export const products: Product[] = [
     category: "apple",
     price: 1150000,
     availability: "unconfirmed",
+    color: "#e8c9d1",
+    art: "iphone",
     description:
       "Sample listing for a mainstream iPhone. Replace this text with the real product description.",
     specs: [
@@ -48,6 +52,8 @@ export const products: Product[] = [
     price: 1750000,
     previousPrice: 1850000,
     availability: "unconfirmed",
+    color: "#3b3f45",
+    art: "galaxy",
     description:
       "Sample listing for a flagship Galaxy phone. Replace this text with the real product description.",
     specs: [
@@ -64,6 +70,8 @@ export const products: Product[] = [
     category: "samsung",
     price: 520000,
     availability: "unconfirmed",
+    color: "#b9c4d6",
+    art: "galaxy",
     description:
       "Sample listing for a mid-range Galaxy phone. Replace this text with the real product description.",
     specs: [
@@ -80,6 +88,8 @@ export const products: Product[] = [
     category: "pixel",
     price: 1300000,
     availability: "unconfirmed",
+    color: "#d9d6cc",
+    art: "pixel",
     description:
       "Sample listing for a Pixel phone. Replace this text with the real product description.",
     specs: [
@@ -97,6 +107,8 @@ export const products: Product[] = [
     price: 365000,
     previousPrice: 395000,
     availability: "unconfirmed",
+    color: "#2b4a43",
+    art: "round",
     description:
       "Sample listing for a Tecno phone. Replace this text with the real product description.",
     specs: [
@@ -113,6 +125,8 @@ export const products: Product[] = [
     category: "infinix",
     price: 290000,
     availability: "unconfirmed",
+    color: "#c7d0c1",
+    art: "round",
     description:
       "Sample listing for an Infinix phone. Replace this text with the real product description.",
     specs: [
@@ -129,6 +143,9 @@ export const products: Product[] = [
     category: "accessories",
     price: 18000,
     availability: "unconfirmed",
+    color: "#ececec",
+    art: "accessory",
+    accessoryIcon: "charger",
     description:
       "Sample accessory listing. Replace this text with the real product description.",
     specs: [
@@ -145,6 +162,9 @@ export const products: Product[] = [
     price: 35000,
     previousPrice: 42000,
     availability: "unconfirmed",
+    color: "#ececec",
+    art: "accessory",
+    accessoryIcon: "earbuds",
     description:
       "Sample accessory listing. Replace this text with the real product description.",
     specs: [
@@ -160,6 +180,9 @@ export const products: Product[] = [
     category: "accessories",
     price: 32000,
     availability: "unconfirmed",
+    color: "#ececec",
+    art: "accessory",
+    accessoryIcon: "powerbank",
     description:
       "Sample accessory listing. Replace this text with the real product description.",
     specs: [
@@ -175,6 +198,9 @@ export const products: Product[] = [
     category: "accessories",
     price: 6500,
     availability: "unconfirmed",
+    color: "#ececec",
+    art: "accessory",
+    accessoryIcon: "cable",
     description:
       "Sample accessory listing. Replace this text with the real product description.",
     specs: [
@@ -190,6 +216,8 @@ export const products: Product[] = [
     category: "infinix",
     price: 420000,
     availability: "unconfirmed",
+    color: "#1f2937",
+    art: "round",
     description:
       "Sample listing for an Infinix phone. Replace this text with the real product description.",
     specs: [
@@ -207,6 +235,8 @@ export const products: Product[] = [
     price: 780000,
     previousPrice: 820000,
     availability: "unconfirmed",
+    color: "#b8c2d6",
+    art: "tablet",
     description:
       "Sample listing for an iPad. Replace this text with the real product description.",
     specs: [
@@ -223,6 +253,8 @@ export const products: Product[] = [
     category: "ipad",
     price: 480000,
     availability: "unconfirmed",
+    color: "#e6d9a8",
+    art: "tablet",
     description:
       "Sample listing for an iPad. Replace this text with the real product description.",
     specs: [
@@ -240,6 +272,8 @@ export const products: Product[] = [
     price: 1450000,
     previousPrice: 1550000,
     availability: "unconfirmed",
+    color: "#c9ccd1",
+    art: "laptop",
     description:
       "Sample listing for a MacBook. Replace this text with the real product description.",
     specs: [
@@ -256,6 +290,8 @@ export const products: Product[] = [
     category: "laptops",
     price: 720000,
     availability: "unconfirmed",
+    color: "#a9aeb6",
+    art: "laptop",
     description:
       "Sample listing for a Windows laptop. Replace this text with the real product description.",
     specs: [
@@ -272,6 +308,8 @@ export const products: Product[] = [
     category: "laptops",
     price: 560000,
     availability: "unconfirmed",
+    color: "#8f969f",
+    art: "laptop",
     description:
       "Sample listing for a Windows laptop. Replace this text with the real product description.",
     specs: [
@@ -289,6 +327,8 @@ export const products: Product[] = [
     price: 650000,
     previousPrice: 690000,
     availability: "unconfirmed",
+    color: "#b3b7bd",
+    art: "laptop",
     description:
       "Sample listing for a Windows laptop. Replace this text with the real product description.",
     specs: [
